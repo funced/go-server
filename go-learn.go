@@ -25,6 +25,6 @@ func task(w http.ResponseWriter, r *http.Request) {
 
 func greet(w http.ResponseWriter, r *http.Request) {
 	name := r.URL.Path[len("/greet"):]
-	fmt.Fprintf(w, "hello %s, glad you are practicing Go!", name)
+	fmt.Fprintf(w, "hello %s, wlcm!", name)
 
 }
